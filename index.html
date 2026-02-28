@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Clique no Quadrado e o tempo será reiniciado, e cada vez que você clique no Quadrado o tempo mudar, acumula o seu ponto.">
+    <title>Clique no Quadrado</title>
+    <link rel="stylesheet" href="..//css/Estilo.css">
+</head>
+<body onload="CarregarSite()" onresize="TamanhoDaJanela()">
+    <!--menu do site-->
+    <nav id="menu">
+        <div class="Menu">
+            <h1>CLIQUE<br> NO QUADRADO</h1>
+            <button onclick="ComecarJogo()">INICIAR</button>
+            <p id="Recorde"></p>
+        </div>
+    </nav>
+    <!--o jogo de clique no Quadrado-->
+    <main id="Jogo">
+        <div class="sitemaDeCapessario">
+            <h3 id="TestoPonto"></h3>
+            <p id="TestoTempo">30</p>
+        </div>
+        <div class="sitemaDeJoga">
+            <div class="AriaDoBloco">
+                <div class="bloco"></div>
+            </div>
+        </div>
+    </main>
+    <!--tela de perteu-->
+    <div id="TelaDePerteu">
+        <div class="TestoTela">
+            <h2>VOCÊ PERTEU</h2>
+            <h4 id="testoDaTelaPerteu"></h4>
+            <div class="boxBotao">
+                <button onclick="CarregarSite()">VOLTA</button>
+                <button onclick="ComecarJogo()">JOGA<br> NOVAMENTE</button>
+            </div>
+        </div>
+    </div>
+<script src="..//js/script.js"></script>
+</body>
+</html>
